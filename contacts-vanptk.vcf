@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Van Phan Thuy Khanh
+N:Phan Thuy Khanh;Van;;;
+EMAIL;TYPE=INTERNET;TYPE=WORK:graphics@asev-travel.com
+TEL;TYPE=CELL:0931 879 175
+item1.ADR:;Thảo Điền;214 Nguyễn Văn Hưởng;An Khánh;;;VN;214 Nguyễn Văn Hưởn
+ g\nThảo Điền\nAn Khánh\nVN
+item1.X-ABLabel:
+ORG:ASEV Travel
+TITLE:Team leader - Senior Graphic Designer
+item2.URL:www.asev-travel.com
+item2.X-ABLabel:
+CATEGORIES:myContacts
+END:VCARD
